@@ -38,11 +38,11 @@
   },
   "devDependencies": {
     "@fastify/deepmerge": "^3.2.1",
-    "@types/node": "^26.6.4",
-    "postcss-selector-parser": "^7.1.6",
-    "tailwindcss": "^4.3.3",
+    "@types/node": "^26.6.12",
+    "postcss-selector-parser": "^7.2.1",
+    "tailwindcss": "^4.3.5",
     "tsconfig": "workspace:*",
-    "tsdown": "0.23.0"
+    "tsdown": "0.23.10"
   },
   "peerDependencies": {
     "tailwindcss": "^4.0.0"
